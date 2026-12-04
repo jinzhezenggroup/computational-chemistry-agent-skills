@@ -32,9 +32,9 @@ last_upstream_ref = "master"
 updated_at = "2026-12-05T12:24:54.173813+00:00"
 
 [jobs."dpdata-minimizer"]
-last_upstream_commit = "32febda08e269a512db61ff1f4dcf193be29bef8"
+last_upstream_commit = "895ddadef52f7ce6397fcd5b9117acc3f4923a3f"
 last_upstream_ref = "master"
-updated_at = "2026-03-25T11:34:56.449573+00:00"
+updated_at = "2026-12-05T12:24:56.239210+00:00"
 
 [jobs."dpdisp-submit"]
 last_upstream_commit = "e9094e377075f5311955dea78d599f78fad465a3"
