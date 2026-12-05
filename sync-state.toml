@@ -17,24 +17,24 @@ last_upstream_ref = "master"
 updated_at = "2026-10-25T06:40:49.506539+00:00"
 
 [jobs."deepmd-train"]
-last_upstream_commit = "cc7fdd785cc1c746268ba96b7244c5757147f75c"
+last_upstream_commit = "7477c9aea39a06786a894fa978dee362010a82ed"
 last_upstream_ref = "master"
-updated_at = "2026-10-25T06:40:59.301923+00:00"
+updated_at = "2026-12-05T12:25:16.080660+00:00"
 
 [jobs."dpdata-cli"]
-last_upstream_commit = "85ae95d3396eb01bcdb25eb399928bf48872900f"
+last_upstream_commit = "895ddadef52f7ce6397fcd5b9117acc3f4923a3f"
 last_upstream_ref = "master"
-updated_at = "2026-08-20T18:28:42.800647+00:00"
+updated_at = "2026-12-05T12:24:49.368789+00:00"
 
 [jobs."dpdata-driver"]
-last_upstream_commit = "32febda08e269a512db61ff1f4dcf193be29bef8"
+last_upstream_commit = "895ddadef52f7ce6397fcd5b9117acc3f4923a3f"
 last_upstream_ref = "master"
-updated_at = "2026-03-25T11:34:53.749356+00:00"
+updated_at = "2026-12-05T12:24:54.173813+00:00"
 
 [jobs."dpdata-minimizer"]
-last_upstream_commit = "32febda08e269a512db61ff1f4dcf193be29bef8"
+last_upstream_commit = "895ddadef52f7ce6397fcd5b9117acc3f4923a3f"
 last_upstream_ref = "master"
-updated_at = "2026-03-25T11:34:56.449573+00:00"
+updated_at = "2026-12-05T12:24:56.239210+00:00"
 
 [jobs."dpdisp-submit"]
 last_upstream_commit = "e9094e377075f5311955dea78d599f78fad465a3"
