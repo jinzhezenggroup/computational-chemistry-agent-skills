@@ -12,9 +12,9 @@ last_upstream_ref = "master"
 updated_at = "2026-06-03T14:01:38.375681+00:00"
 
 [jobs."deepmd-python-inference"]
-last_upstream_commit = "cc7fdd785cc1c746268ba96b7244c5757147f75c"
+last_upstream_commit = "ff78ea25652927d55a888ba6c433073aba02a125"
 last_upstream_ref = "master"
-updated_at = "2026-10-25T06:40:49.506539+00:00"
+updated_at = "2027-01-02T12:24:47.709874+00:00"
 
 [jobs."deepmd-train"]
 last_upstream_commit = "cc7fdd785cc1c746268ba96b7244c5757147f75c"
