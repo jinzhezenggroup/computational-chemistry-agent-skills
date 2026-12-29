@@ -17,9 +17,9 @@ last_upstream_ref = "master"
 updated_at = "2027-01-02T12:24:47.709874+00:00"
 
 [jobs."deepmd-train"]
-last_upstream_commit = "7477c9aea39a06786a894fa978dee362010a82ed"
+last_upstream_commit = "ff78ea25652927d55a888ba6c433073aba02a125"
 last_upstream_ref = "master"
-updated_at = "2027-01-02T12:24:56.875144+00:00"
+updated_at = "2027-01-02T12:24:58.528327+00:00"
 
 [jobs."dpdata-cli"]
 last_upstream_commit = "895ddadef52f7ce6397fcd5b9117acc3f4923a3f"
