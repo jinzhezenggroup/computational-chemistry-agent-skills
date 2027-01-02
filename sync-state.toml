@@ -12,29 +12,29 @@ last_upstream_ref = "master"
 updated_at = "2026-06-03T14:01:38.375681+00:00"
 
 [jobs."deepmd-python-inference"]
-last_upstream_commit = "cc7fdd785cc1c746268ba96b7244c5757147f75c"
+last_upstream_commit = "ff78ea25652927d55a888ba6c433073aba02a125"
 last_upstream_ref = "master"
-updated_at = "2026-10-25T06:40:49.506539+00:00"
+updated_at = "2027-01-02T12:24:47.709874+00:00"
 
 [jobs."deepmd-train"]
-last_upstream_commit = "cc7fdd785cc1c746268ba96b7244c5757147f75c"
+last_upstream_commit = "ff78ea25652927d55a888ba6c433073aba02a125"
 last_upstream_ref = "master"
-updated_at = "2026-10-25T06:40:59.301923+00:00"
+updated_at = "2027-01-02T12:24:58.528327+00:00"
 
 [jobs."dpdata-cli"]
-last_upstream_commit = "85ae95d3396eb01bcdb25eb399928bf48872900f"
+last_upstream_commit = "895ddadef52f7ce6397fcd5b9117acc3f4923a3f"
 last_upstream_ref = "master"
-updated_at = "2026-08-20T18:28:42.800647+00:00"
+updated_at = "2027-01-02T12:24:15.548071+00:00"
 
 [jobs."dpdata-driver"]
-last_upstream_commit = "32febda08e269a512db61ff1f4dcf193be29bef8"
+last_upstream_commit = "895ddadef52f7ce6397fcd5b9117acc3f4923a3f"
 last_upstream_ref = "master"
-updated_at = "2026-03-25T11:34:53.749356+00:00"
+updated_at = "2027-01-02T12:24:21.606447+00:00"
 
 [jobs."dpdata-minimizer"]
-last_upstream_commit = "32febda08e269a512db61ff1f4dcf193be29bef8"
+last_upstream_commit = "895ddadef52f7ce6397fcd5b9117acc3f4923a3f"
 last_upstream_ref = "master"
-updated_at = "2026-03-25T11:34:56.449573+00:00"
+updated_at = "2027-01-02T12:24:24.180538+00:00"
 
 [jobs."dpdisp-submit"]
 last_upstream_commit = "e9094e377075f5311955dea78d599f78fad465a3"
@@ -47,9 +47,9 @@ last_upstream_ref = "master"
 updated_at = "2026-09-21T12:36:46.272521+00:00"
 
 [jobs."lammps-deepmd"]
-last_upstream_commit = "cc7fdd785cc1c746268ba96b7244c5757147f75c"
+last_upstream_commit = "ff78ea25652927d55a888ba6c433073aba02a125"
 last_upstream_ref = "master"
-updated_at = "2026-10-25T06:41:05.813562+00:00"
+updated_at = "2027-01-02T12:25:08.036868+00:00"
 
 [jobs."reacnetgenerator"]
 last_upstream_commit = "84612a228a0c47ba4c22caef7942b30e20aa18dd"
